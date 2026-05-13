@@ -1,0 +1,88 @@
+CASE INTAKE MEMORANDUM
+PRIVILEGED & CONFIDENTIAL — ATTORNEY WORK PRODUCT
+
+Matter:        Hardman Industries v. Zane & Associates
+Matter No.:    PSL-2025-0142
+Intake Date:   April 3, 2025
+Intake by:     Mike Ross, Associate
+Reviewing:     Harvey R. Specter, Partner
+
+I. PARTIES
+
+Plaintiff:     Hardman Industries, Inc. (Delaware corporation,
+               principal place of business at 14 Wall Street, NY)
+Defendants:    (1) Zane & Associates, P.C. (boutique law firm
+                   formerly representing Plaintiff in M&A matters)
+               (2) William "Bill" Hardman (former CEO of Plaintiff;
+                   no familial relation to Daniel Hardman, opposing
+                   counsel)
+
+II. BACKGROUND
+
+In Q1 2023, Plaintiff retained Zane & Associates ("Zane") to advise
+on the proposed acquisition of Velocity Data Systems for
+USD 480 million. Defendant William Hardman, then-CEO of Plaintiff,
+served as the primary client-side contact for the engagement.
+
+By April 2024 the acquisition had closed at a final purchase price
+of USD 522 million. Plaintiff's internal audit subsequently
+discovered that Velocity's reported recurring revenue had been
+materially overstated and that Zane's diligence team had received
+written notice of the discrepancy from Velocity's controller in a
+memo dated February 2, 2024 (Exhibit A) but failed to escalate it.
+
+The same internal audit further revealed a wire transfer of
+USD 1,750,000.00 from Velocity's CFO to a Cayman Islands shell
+entity ultimately beneficially owned by William Hardman, executed
+3 days after the closing on April 17, 2024 (Exhibit B).
+
+III. CLAIMS
+
+We intend to plead the following causes of action:
+
+   Count I:   Breach of Fiduciary Duty (against Zane)
+              — failure to disclose material adverse information
+              learned during the engagement.
+
+   Count II:  Tortious Interference with Contract (against Zane
+              and Hardman)
+              — knowing inducement of breach of Plaintiff's
+              merger agreement.
+
+   Count III: Constructive Fraud (against Hardman)
+              — undisclosed self-dealing.
+
+   Count IV:  Aiding & Abetting Breach of Fiduciary Duty
+              (against Zane)
+              — knowing assistance to Hardman's misconduct.
+
+IV. RELIEF SOUGHT
+
+   (a)  Compensatory damages of not less than USD 42,000,000.00,
+        representing the difference between the actual and fair
+        purchase price.
+   (b)  Disgorgement of all fees paid to Zane during the
+        engagement (approx. USD 3.8M).
+   (c)  Punitive damages.
+   (d)  Pre- and post-judgment interest at the statutory rate.
+   (e)  Costs and attorneys' fees.
+
+V. PROCEDURAL STATUS
+
+   - Complaint to be filed in Supreme Court, New York County, on
+     or before April 18, 2025.
+   - Pre-suit demand letter served March 27, 2025; 21-day
+     response period expires April 17, 2025.
+   - Anticipated motion practice: motion to dismiss likely from
+     Zane on grounds of statute of limitations; we believe the
+     continuing-violation doctrine applies.
+
+VI. KEY EXHIBITS COLLECTED
+
+   Ex. A: Velocity controller memo dated February 2, 2024
+   Ex. B: Wire transfer record dated April 17, 2024
+   Ex. C: Engagement letter (Zane), dated January 5, 2023
+   Ex. D: Internal audit report dated March 2, 2025
+   Ex. E: Acquisition closing memorandum dated April 14, 2024
+
+— END OF INTAKE MEMO —

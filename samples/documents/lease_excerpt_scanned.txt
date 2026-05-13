@@ -1,0 +1,103 @@
+[NOTE: This file simulates the typical output of an OCR pass over a
+fax-quality lease scan. Spacing, broken hyphenation, and a few
+character-level confusions are preserved verbatim so the downstream
+normaliser and structured-field extractor can be tested on realistic
+input. The seed script also generates a real PNG version of this file
+that exercises the tesseract.js pipeline end-to-end.]
+
+
+COMMERCIAL  LEASE  AGREEMENT
+
+THIS COMMERCIAL LEASE AGREEMENT  (the  "Lease") is entered into  on this
+8th  day of Sept-
+ember,  2023,   by   and   between:
+
+  LANDLORD:  Bertram  Gold,Smith  LLC,  a Delaware limited liabi1ity
+            company, having its principal off1ce at 1OO Wall Street,
+            New York,NY 1OOO5 (hereinafter  "Landlord");
+
+         and
+
+  TENANT:    Litt Up Tax  Cl1nic, Inc.,  a New  York  corporation,
+            having its registered office at 432 Park Avenue, Floor
+            18, New  York , NY 1OO22 (hereinafter "Tenant").
+
+
+PREMISES.   Landlord hereby leases to Tenant, and Tenant hereby takes
+from  Landlord, the   following  described  premises   (the
+"Premises"):
+
+   Suite 410, fourth floor of the building known as "Pearson
+   Specter   Tower",   located at 14O5 Broadway,New York, NY
+   1OO18,    comprising   approximately   4,250    rentable
+   square feet,  together with a  proportionate share of
+   the  common areas.
+
+
+TERM.   The term of this Lease shall be five (5) years, commen-
+cing on October 1, 2O23 (the "Commencement Date") and expiring on
+September   3O,  2O28   (the "Expiration  Date"),   unless sooner
+terminated as provided herein.
+
+
+RENT.   Tenant shall pay to Landlord, as Base Rent, the  total
+sum of USD  1,275,OOO.OO over the Term, payab1e in equal monthly
+instalments of  USD 21,25O.OO,  in  advance,  on  the  first
+business day of each calendar month, without offset, deduction, or
+demand. The first such monthly payment shall  be  due on  Octob-
+er 1, 2O23.
+
+
+SECURITY DEPOSIT.    Upon execution hereof,Tenant shall deposit
+with Landlord, by certif1ed funds, the sum of USD 42,5OO.OO as
+security for the faithful   performance of  Tenant's obligations
+hereunder.
+
+
+PERMITTED   USE.    The Premises  shall be used and  occupied
+sol1ely  for general office purposes consistent with a profes-
+sional tax preparation and  consulting practice  and  for no
+other purpose without Landlord's prior written consent.
+
+
+ASSIGNMENT AND SUBLETTING.    Tenant   shall   not  assign  this
+Lease nor   sub1et   all   or  any portion   of   the   Premises
+without  the prior  written  consent  of Landlord, which  consent
+shall  not  be  unreasonably withheld   or   delayed,   provided
+however  that  no  assignment   or subletting shall  release
+Tenant   from   its   obligations hereunder.
+
+
+REPAIRS AND MAINTENANCE. Tenant shall, at its sole cost and
+expense, keep   the    Premises   in   good  order, condition,
+and repair, including all   non-structural   interior   repairs.
+Landlord shall be responsible for  structural   repairs   and
+major   systems (HVAC, plumbing, electrical) servicing   the
+building   generally.
+
+
+INSURANCE.  Tenant shall maintain, at its sole cost and expense,
+during   the   term   of   this   Lease,    commercial   general
+liability   insurance   with   a   minimum   combined   single
+limit   of   USD   2,OOO,OOO.OO   per   occurrence   covering
+bodily   injury,   property   damage,   and   contractual liability.
+
+
+DEFAULT.   In   the   event Tenant fails to pay any installment of
+rent  within  fifteen  (15) days of the date due, or otherwise
+defaults in the performance of any obligation hereunder and fails
+to cure such default within thirty (30) days of written  notice
+from   Landlord,   Landlord    may,   in   addition   to    all
+other  remedies,   terminate  this Lease and  re-enter the
+Premises.
+
+
+SIGNATURES,
+
+LANDLORD:    /s/ Bertram Gold-Smith               Date: 09-08-2023
+             Managing Member, Bertram GoldSmith LLC
+
+
+TENANT:      /s/ Louis Marlowe Litt              Date: O9-O8-2O23
+             Chief Executive Officer
+             Litt Up Tax Clinic, Inc.

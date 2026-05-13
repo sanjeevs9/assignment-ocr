@@ -1,0 +1,295 @@
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --border: #e7e5e4;
+  --text: #1c1917;
+  --muted: #78716c;
+  --accent: #1e293b;
+  --accent-soft: #f1f5f9;
+  --good: #166534;
+  --bad: #991b1b;
+  --warn: #92400e;
+  --mono: ui-monospace, "SF Mono", Menlo, Monaco, "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  border: 1px solid var(--accent);
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+button.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+textarea {
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 280px 1fr 360px;
+  height: 100vh;
+}
+
+.col {
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 16px;
+  background: var(--surface);
+}
+.col:last-child {
+  border-right: 0;
+}
+
+.col h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.doc {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+.doc.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.doc .name {
+  font-weight: 600;
+  word-break: break-all;
+}
+.doc .meta {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.draft {
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.draft textarea {
+  width: 100%;
+  min-height: 320px;
+}
+
+.cite {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 4px;
+  padding: 0 4px;
+  margin: 0 2px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.evidence {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  border-radius: 0 6px 6px 0;
+}
+.evidence .src {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.pattern {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+.pattern .cat {
+  display: inline-block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--accent);
+  color: white;
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+}
+.pattern .meta {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.status-pill {
+  font-size: 11px;
+  font-family: var(--mono);
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--accent-soft);
+}
+.status-pill.ready { background: #dcfce7; color: var(--good); }
+.status-pill.error { background: #fee2e2; color: var(--bad); }
+.status-pill.processing { background: #fef3c7; color: var(--warn); }
+
+.diff-add { background: #dcfce7; color: var(--good); }
+.diff-del { background: #fee2e2; color: var(--bad); text-decoration: line-through; }
+
+pre, code {
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.draft-content {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Markdown rendering inside the draft preview. Tight, lawyer-readable. */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  margin: 1.25em 0 0.4em;
+  line-height: 1.25;
+}
+.markdown-body h1 { font-size: 20px; }
+.markdown-body h2 {
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 4px;
+}
+.markdown-body h3 { font-size: 14px; font-weight: 600; }
+.markdown-body h4 { font-size: 13px; font-weight: 600; color: var(--muted); }
+.markdown-body p { margin: 0.5em 0; }
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.4em 0;
+  padding-left: 22px;
+}
+.markdown-body li { margin: 2px 0; }
+.markdown-body li > input[type="checkbox"] { margin-right: 6px; }
+.markdown-body code {
+  background: var(--accent-soft);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+.markdown-body pre {
+  background: var(--accent-soft);
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+.markdown-body pre code { background: transparent; padding: 0; }
+.markdown-body blockquote {
+  border-left: 3px solid var(--border);
+  padding-left: 10px;
+  color: var(--muted);
+  margin: 0.5em 0;
+}
+.markdown-body table {
+  border-collapse: collapse;
+  margin: 0.5em 0;
+}
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--border);
+  padding: 4px 8px;
+  font-size: 13px;
+}
+.markdown-body hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1em 0;
+}
+
+/* Evidence chunk decorations: page chips + diagram notes. */
+.page-chip {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  background: white;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 0 5px;
+  margin: 0 4px;
+  vertical-align: middle;
+}
+.diagram-note {
+  display: inline-block;
+  font-style: italic;
+  color: var(--muted);
+  background: white;
+  border: 1px dashed var(--border);
+  border-radius: 4px;
+  padding: 0 6px;
+  margin: 0 2px;
+  font-size: 12px;
+}
+.evidence {
+  white-space: normal;
+  word-break: break-word;
+}
